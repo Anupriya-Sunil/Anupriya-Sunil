@@ -1,6 +1,6 @@
 # ✨ Hi, I'm Anu Priya!
 
-### 🐍 Python Developer | Django Enthusiast | Backend Developer
+### 🐍 Python Developer | Django Enthusiast | Backend Developer | Frontend Developer
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;Django+%26+REST+API+Enthusiast;Building+Projects+with+Passion" />
